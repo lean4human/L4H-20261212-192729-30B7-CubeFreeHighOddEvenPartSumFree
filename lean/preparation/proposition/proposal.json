@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Thus, $A\\cap 2\\mathbb{Z}_m$ is 2-cube-free.",
+      "id": "source-claim",
+      "lean_fragment": "∀ (m : ℕ) [NeZero m], 4 ∣ m → ¬ 3 ∣ m →\n    ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      3 * m < 8 * (A.filter fun x => x.val % 2 = 1).card →\n      let evenPart := A.filter fun x => x.val % 2 = 0\n      ∀ x ∈ evenPart, ∀ y ∈ evenPart, x + y ∉ evenPart",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-f0d18800b26179d846d139b129424ad68e5056cc",
+  "reading": {
+    "en": {
+      "contribution": "The Lean proposition states the sum-free conclusion for the entire selected even part.",
+      "credit": "Žarko Ranđelović, Sets without projective cubes in cyclic groups, November 2026 preprint. Section 2, proof of Proposition 2, high odd-layer density case, page 4.",
+      "motivation": "The even-part conclusion is the step that bounds the contribution of the subgroup of multiples of four in the proof of Proposition Two.",
+      "statement": "Let $m$ be a positive multiple of four coprime to three. If a projective three-cube-free subset $A$ of the cyclic group has more than three quarters of all odd residues, then its even part is sum-free.",
+      "title": "Sum-free even residues above the high odd-density threshold"
+    },
+    "zh": {
+      "contribution": "Lean 命题对偶数部分的任意两个元素陈述无和性质。",
+      "credit": "Žarko Ranđelović，《循环群中不含射影立方体的集合》，二零二六年十一月预印本第一版。第二节第四页，命题二证明中奇数层密度较高的情形。",
+      "motivation": "该性质用于命题二对偶数子群的计数。",
+      "statement": "设 $m$ 为与三互素的四的正倍数。若循环群中不含三维射影立方体的集合 $A$ 包含的奇数剩余类超过全体奇数剩余类的四分之三，则 $A$ 的偶数部分为无和集。",
+      "title": "奇数层密度较高时偶数部分为无和集"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-192729-30B7-CubeFreeHighOddEvenPartSumFree",
+  "review_scope": {
+    "boundary_cases": "The strict threshold is retained. Repeated even inputs are included. The even part may be empty.",
+    "correspondence": {
+      "conclusion": "The sum of any two selected even residues is excluded from the same even part.",
+      "correspondence": "The odd coset has half the modulus as cardinality. Cross multiplying the strict three-quarters threshold gives eight times the selected odd count greater than three times the modulus.",
+      "definitions": "Projective cube generators may repeat. The parity of a residue is the parity of its least nonnegative representative. A sum-free set contains no two members whose sum also belongs to that set.",
+      "hypotheses": "The case is under the positive modulus, divisibility, cube-free and strict density hypotheses of the source.",
+      "reviewer": "site-review-5XAC_6PnWRV8VOJDzY0GUun9TJrONlFMulxab_d7kbg",
+      "scope": "The even-part conclusion is the step that bounds the contribution of the subgroup of multiples of four in the proof of Proposition Two.",
+      "source_statement": "The even-part conclusion immediately follows the averaging argument with four translates on the fourth page."
+    },
+    "dependencies": "Finite cyclic arithmetic, parity of representatives and the definition of projective cube avoidance.",
+    "domains": "Positive cyclic moduli divisible by four and coprime to three, with finite subsets of their residue sets.",
+    "nonvacuity": "The set of all odd residues satisfies the threshold and is projective three-cube-free, since the sum of two odd residues is even.",
+    "preparer": "site-publication-f0d18800b26179d846d139b129424ad68e5056cc",
+    "reviewer": "site-review-5XAC_6PnWRV8VOJDzY0GUun9TJrONlFMulxab_d7kbg",
+    "source_sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e",
+    "target_digest": "b1f928709908dc87447ceabcee58675e9ce109e2850f9959d7a3bf03c217647d"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Žarko Ranđelović"
+    ],
+    "locator": "Section 2, proof of Proposition 2, high odd-layer density case, page 4",
+    "path": "README.md",
+    "prior_credit": "Žarko Ranđelović proves the even-part conclusion in the high odd-density case on page four. Sisyphus-usiy supplies a complete later argument in Section 6, Step 3, sum-free selected even residues.",
+    "revision": "f0d18800b26179d846d139b129424ad68e5056cc",
+    "sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e"
+  },
+  "source_digest": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e",
+  "sources": {
+    "README.md": {
+      "sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef ProjectiveCubeFree {G : Type} [AddCommMonoid G] (A : Finset G) : Prop :=\n  ¬ ∃ x y z : G, x ∈ A ∧ y ∈ A ∧ z ∈ A ∧ x + y ∈ A ∧ x + z ∈ A ∧\n    y + z ∈ A ∧ x + y + z ∈ A\n\ndef wishpool_target_prop : Prop :=\n  ∀ (m : ℕ) [NeZero m], 4 ∣ m → ¬ 3 ∣ m →\n    ∀ A : Finset (ZMod m), ProjectiveCubeFree A →\n      3 * m < 8 * (A.filter fun x => x.val % 2 = 1).card →\n      let evenPart := A.filter fun x => x.val % 2 = 0\n      ∀ x ∈ evenPart, ∀ y ∈ evenPart, x + y ∉ evenPart\n",
+    "state": "preparing",
+    "target_digest": "b1f928709908dc87447ceabcee58675e9ce109e2850f9959d7a3bf03c217647d"
+  },
+  "target_id": "proposition"
+}
