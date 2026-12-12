@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The strict density test permits the full odd coset. Repeated even elements are covered, and when the even part is empty the conclusion holds for every pair.",
+      "clause": "source-claim",
+      "conclusion": "If two selected even residues and their sum were selected, translating the four odd membership conditions would leave an odd residue satisfying all four, giving the seven members of a forbidden cube.",
+      "definitions": "The cube configuration consists of all seven nonempty subset sums of three generators, including repetitions. The even part is filtered using the canonical residue representative.",
+      "dependencies": "Mathlib supplies finite residue groups, parity, finite cardinalities and the group addition used for the configuration.",
+      "hypotheses": "The odd class has half the modulus as cardinality. Eight times the selected odd count greater than three times the modulus is its strict three-quarters density condition.",
+      "nonvacuity": "The full odd coset is cube-free because the sum of any two odd residues is even. It meets the strict threshold in every modulus in scope.",
+      "quantifiers": "The proposition quantifies each positive cyclic modulus divisible by four and coprime to three, each candidate finite set, and each pair of selected even elements.",
+      "scope_and_credit": "The fourth page of the original edition and Step Three in Section Six of the later proof give this four-translate argument under the target's assumptions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9787da415aa37c52d0d9fe5dc98a1c554c459a4a8db63a593605a63476e5e037",
+  "repository": "lean4human/L4H-20261212-192729-30B7-CubeFreeHighOddEvenPartSumFree",
+  "reviewer_operation": "site-review-5XAC_6PnWRV8VOJDzY0GUun9TJrONlFMulxab_d7kbg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposition quantifies each positive cyclic modulus divisible by four and coprime to three, each candidate finite set, and each pair of selected even elements. The cube configuration consists of all seven nonempty subset sums of three generators, including repetitions. The even part is filtered using the canonical residue representative. The odd class has half the modulus as cardinality. Eight times the selected odd count greater than three times the modulus is its strict three-quarters density condition. If two selected even residues and their sum were selected, translating the four odd membership conditions would leave an odd residue satisfying all four, giving the seven members of a forbidden cube. The strict density test permits the full odd coset. Repeated even elements are covered, and when the even part is empty the conclusion holds for every pair. The full odd coset is cube-free because the sum of any two odd residues is even. It meets the strict threshold in every modulus in scope. Mathlib supplies finite residue groups, parity, finite cardinalities and the group addition used for the configuration. The fourth page of the original edition and Step Three in Section Six of the later proof give this four-translate argument under the target's assumptions.",
+  "source_digest": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e",
+  "target_id": "proposition"
+}
