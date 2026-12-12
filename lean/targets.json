@@ -24,6 +24,30 @@
           "value": "这个无和性质控制四的倍数所成子群对总体密度的贡献。"
         }
       },
+      "review": {
+        "boundary_cases": "The strict threshold is retained. Repeated even inputs are included. The even part may be empty.",
+        "correspondence": {
+          "conclusion": "The sum of any two selected even residues is excluded from the same even part.",
+          "correspondence": "The odd coset has half the modulus as cardinality. Cross multiplying the strict three-quarters threshold gives eight times the selected odd count greater than three times the modulus.",
+          "definitions": "Projective cube generators may repeat. The parity of a residue is the parity of its least nonnegative representative. A sum-free set contains no two members whose sum also belongs to that set.",
+          "hypotheses": "The case is under the positive modulus, divisibility, cube-free and strict density hypotheses of the source.",
+          "reviewer": "site-review-5XAC_6PnWRV8VOJDzY0GUun9TJrONlFMulxab_d7kbg",
+          "scope": "The even-part conclusion is the step that bounds the contribution of the subgroup of multiples of four in the proof of Proposition Two.",
+          "source_statement": "The even-part conclusion immediately follows the averaging argument with four translates on the fourth page."
+        },
+        "dependencies": "Finite cyclic arithmetic, parity of representatives and the definition of projective cube avoidance.",
+        "domains": "Positive cyclic moduli divisible by four and coprime to three, with finite subsets of their residue sets.",
+        "evidence": {
+          "audit_sha256": "ecf0bdc6f248096273bd9aa7590e71817a6abbd19dfe1746608ad95646474c08",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9787da415aa37c52d0d9fe5dc98a1c554c459a4a8db63a593605a63476e5e037"
+        },
+        "nonvacuity": "The set of all odd residues satisfies the threshold and is projective three-cube-free, since the sum of two odd residues is even.",
+        "preparer": "site-publication-f0d18800b26179d846d139b129424ad68e5056cc",
+        "reviewer": "site-review-5XAC_6PnWRV8VOJDzY0GUun9TJrONlFMulxab_d7kbg",
+        "source_sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e",
+        "target_digest": "b1f928709908dc87447ceabcee58675e9ce109e2850f9959d7a3bf03c217647d"
+      },
       "source": {
         "authors": [
           "Žarko Ranđelović"
@@ -34,7 +58,7 @@
         "revision": "f0d18800b26179d846d139b129424ad68e5056cc",
         "sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b1f928709908dc87447ceabcee58675e9ce109e2850f9959d7a3bf03c217647d"
     }
   }
