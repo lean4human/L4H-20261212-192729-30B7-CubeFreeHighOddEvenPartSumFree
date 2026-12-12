@@ -9,5 +9,33 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-192729-30B7-CubeFreeHighOddEvenPartSumFree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $m$ be a positive multiple of four coprime to three. If a projective three-cube-free subset $A$ of the cyclic group has more than three quarters of all odd residues, then its even part is sum-free.",
+          "title": "Sum-free even residues above the high odd-density threshold",
+          "value": "The even-part conclusion is the step that bounds the contribution of the subgroup of multiples of four in the proof of Proposition Two."
+        },
+        "zh": {
+          "statement": "设 $m$ 为与三互素的四的正倍数。若循环群中不含三维射影立方体的集合 $A$ 包含的奇数剩余类超过全体奇数剩余类的四分之三，则 $A$ 的偶数部分为无和集。",
+          "title": "奇数层密度较高时偶数部分为无和集",
+          "value": "这个无和性质控制四的倍数所成子群对总体密度的贡献。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Žarko Ranđelović"
+        ],
+        "locator": "Section 2, proof of Proposition 2, high odd-layer density case, page 4",
+        "path": "README.md",
+        "prior_credit": "Žarko Ranđelović proves the even-part conclusion in the high odd-density case on page four. Sisyphus-usiy supplies a complete later argument in Section 6, Step 3, sum-free selected even residues.",
+        "revision": "f0d18800b26179d846d139b129424ad68e5056cc",
+        "sha256": "17148de1baa24d1628b27a8f4952478bb1fb6c0c4f5bdc4f759ecbb4c3bbf08e"
+      },
+      "state": "preparing",
+      "target_digest": "b1f928709908dc87447ceabcee58675e9ce109e2850f9959d7a3bf03c217647d"
+    }
+  }
 }
